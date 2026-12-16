@@ -9,7 +9,7 @@ Status: PREPARE ONLY. Do not submit until author directs.
 
 Manuscript: Open AI Can Heal, Open AI Can Harm: Tiered Access, Verification, and Why Public Science Needs Guardrails
 Author: Adjimon Kouatonou, MBA, Mercy University. ORCID 0009-0005-5500-4919. Corresponding author.
-Preprint DOI: 10.5281/zenodo.25260412 (disclose preprint in cover letter)
+Preprint DOI: 10.5281/zenodo.25265821 (disclose preprint in cover letter)
 Code: https://colab.research.google.com/drive/1fGlsfW1G1bp7XoRE0cIKQEdmy2GDgbVL?usp=sharing
 Data: UCI Phishing Websites (11,055; test 1,225 phishing; public 968, registered 1,112, verified 1,185, adaptation 819, cheap adaptation 867)
 
