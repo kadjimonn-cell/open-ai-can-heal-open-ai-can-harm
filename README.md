@@ -23,6 +23,13 @@ Open AI can heal, and open AI can harm. This paper tests tiered access as a guar
 ## Files
 - `Open_AI_Can_Heal_Open_AI_Can_Harm_Paper15.ipynb`: reproducible notebook
 - `Adjimon_Kouatonou_Open_AI_Can_Heal_Open_AI_Can_Harm_Research_Paper_15.pdf`: paper PDF
+- `CITATION.cff`: citation metadata
+- `LICENSE`: Creative Commons Attribution 4.0 International license
 
-Keywords: open AI, tiered access, verification, public science, guardrails, phishing, machine learning, cybersecurity, attacker adaptation, trust signals.
-License: CC-BY-4.0 (Zenodo record).
+Keywords: open AI, tiered access, verification, phishing, public science, guardrails, open science, AI safety, phishing detection, dual use, cybersecurity, machine learning, attacker adaptation, trust signals.
+
+## Citation
+Kouatonou, A. (2026). *Open AI Can Heal, Open AI Can Harm: Tiered Access, Verification, and Why Public Science Needs Guardrails* (Research Paper No. 15). Zenodo. https://doi.org/10.5281/zenodo.25260412
+
+## License
+CC-BY-4.0 (Zenodo record). See `LICENSE`.
