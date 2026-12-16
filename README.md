@@ -1,4 +1,4 @@
-# 🇺🇸 Open AI Can Heal, Open AI Can Harm 🇺🇸 Research Paper №15
+# 🇺🇸 Open AI Can Heal, Open AI Can Harm 🇺🇸 Research Paper №15![Cover image for Research Paper 15, Open AI Can Heal, Open AI Can Harm](https://cdn-images-1.medium.com/max/800/0*IUhTRkxaU0Nbs75_)
 
 **Tiered Access, Verification, and Why Public Science Needs Guardrails**
 
@@ -14,11 +14,11 @@ Adjimon Kouatonou, MBA, Mercy University
 - Medium: https://medium.com/@adjimonkouatonou/open-ai-can-heal-open-ai-can-harm-research-paper-15-cfd0a7bbb610
 
 ## Abstract
-Open AI can heal, and open AI can harm. This paper tests tiered access as a guardrail for public science using the public UCI Phishing Websites dataset (11,055 websites: 4,898 phishing, 6,157 legitimate; 30 features). Test set: 2,764 websites including 1,225 phishing (75/25 stratified, seed 42). Random Forest: public tier (8 features) caught 968/1,225; registered tier (15) caught 1,112; verified full tier (30) caught 1,185. Attacker adaptation flipping 8 trust signals dropped the verified model to 819; cheap 3-signal adaptation dropped it to 867. Lesson: openness with guardrails — tier capability, verify identity and provenance, evaluate under attacker adaptation.
+Open AI can heal, and open AI can harm. This paper tests tiered access as a guardrail for public science using the public UCI Phishing Websites dataset (11,055 websites: 4,898 phishing, 6,157 legitimate; 30 features). Test set: 2,764 websites including 1,225 phishing (75/25 stratified, seed 42). Random Forest: public tier (8 features) caught 968/1,225; registered tier (15) caught 1,112; verified full tier (30) caught 1,185. Attacker adaptation flipping 8 trust signals dropped the verified model to 819; cheap 3-signal adaptation dropped it to 867. Lesson: openness with guardrails: tier capability, verify identity and provenance, evaluate under attacker adaptation.
 
 ## Files
-- `Open_AI_Can_Heal_Open_AI_Can_Harm_Paper15.ipynb` — reproducible notebook
-- `Adjimon_Kouatonou_Open_AI_Can_Heal_Open_AI_Can_Harm_Research_Paper_15.pdf` — paper PDF
+- `Open_AI_Can_Heal_Open_AI_Can_Harm_Paper15.ipynb`: reproducible notebook
+- `Adjimon_Kouatonou_Open_AI_Can_Heal_Open_AI_Can_Harm_Research_Paper_15.pdf`: paper PDF
 
 Keywords: open AI, tiered access, verification, public science, guardrails, phishing, machine learning, cybersecurity, attacker adaptation, trust signals.
 License: CC-BY-4.0 (Zenodo record).
