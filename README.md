@@ -1,4 +1,6 @@
-# 🇺🇸 Open AI Can Heal, Open AI Can Harm 🇺🇸 Research Paper №15![Cover image for Research Paper 15, Open AI Can Heal, Open AI Can Harm](https://cdn-images-1.medium.com/max/800/0*IUhTRkxaU0Nbs75_)
+# 🇺🇸 Open AI Can Heal, Open AI Can Harm 🇺🇸 Research Paper №15  
+
+![Cover image for Research Paper 15, Open AI Can Heal, Open AI Can Harm, DOI 10.5281/zenodo.25260412](https://zenodo.org/api/iiif/record:25260412:Adjimon_Kouatonou_Open_AI_Can_Heal_Open_AI_Can_Harm_Research_Paper_15.pdf/full/%5E750,/0/default.jpg)
 
 **Tiered Access, Verification, and Why Public Science Needs Guardrails**
 
@@ -10,7 +12,9 @@ Adjimon Kouatonou, MBA, Mercy University
 - Research hub: https://kadjimonn-cell.github.io/
 - ORCID: https://orcid.org/0009-0005-5500-4919
 - Google Scholar: https://scholar.google.com/citations?user=yf0qPNsAAAAJ
-- LinkedIn Article/newsletter: https://www.linkedin.com/pulse/open-ai-can-heal-harm-research-paper-15-adjimon-kouatonou--lqvec/ - LinkedIn announcement: https://www.linkedin.com/feed/update/urn:li:activity:7538755586381959168/ - Academia: https://www.academia.edu/184095964/_Open_AI_Can_Heal_Open_AI_Can_Harm_Tiered_Access_Verification_and_Why_Public_Science_Needs_Guardrails_Research_Paper_15
+- LinkedIn Article/newsletter: https://www.linkedin.com/pulse/open-ai-can-heal-harm-research-paper-15-adjimon-kouatonou--lqvec/
+- LinkedIn announcement: https://www.linkedin.com/feed/update/urn:li:activity:7538755586381959168/
+- Academia:  https://www.academia.edu/184095964/_Open_AI_Can_Heal_Open_AI_Can_Harm_Tiered_Access_Verification_and_Why_Public_Science_Needs_Guardrails_Research_Paper_15
 - Medium: https://medium.com/@adjimonkouatonou/open-ai-can-heal-open-ai-can-harm-research-paper-15-cfd0a7bbb610
 
 ## Abstract
