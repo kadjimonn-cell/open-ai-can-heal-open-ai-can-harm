@@ -1,13 +1,13 @@
 # 🇺🇸 Open AI Can Heal, Open AI Can Harm 🇺🇸 Research Paper №15  
 
-![Cover image for Research Paper 15, Open AI Can Heal, Open AI Can Harm, DOI 10.5281/zenodo.25265821](https://zenodo.org/api/iiif/record:25265821:Adjimon_Kouatonou_Open_AI_Can_Heal_Open_AI_Can_Harm_Research_Paper_15.pdf/full/%5E750,/0/default.jpg)
+![Cover image for Research Paper 15, Open AI Can Heal, Open AI Can Harm, DOI 10.5281/zenodo.25427932](https://zenodo.org/api/iiif/record:25427932:Adjimon_Kouatonou_Open_AI_Can_Heal_Open_AI_Can_Harm_Research_Paper_15.pdf/full/%5E750,/0/default.jpg)
 
 **Tiered Access, Verification, and Why Public Science Needs Guardrails**
 
 Adjimon Kouatonou, MBA, Mercy University
 
-- DOI: https://doi.org/10.5281/zenodo.25265821
-- Zenodo: https://zenodo.org/records/25265821
+- DOI: https://doi.org/10.5281/zenodo.25427932
+- Zenodo: https://zenodo.org/records/25427932
 - Colab (Run All): https://colab.research.google.com/drive/1fGlsfW1G1bp7XoRE0cIKQEdmy2GDgbVL?usp=sharing
 - Research hub: https://kadjimonn-cell.github.io/
 - ORCID: https://orcid.org/0009-0005-5500-4919
@@ -29,7 +29,7 @@ Open AI can heal, and open AI can harm. This paper tests tiered access as a guar
 Keywords: open AI, tiered access, verification, phishing, public science, guardrails, open science, AI safety, phishing detection, dual use, cybersecurity, machine learning, attacker adaptation, trust signals.
 
 ## Citation
-Kouatonou, A. (2026). *Open AI Can Heal, Open AI Can Harm: Tiered Access, Verification, and Why Public Science Needs Guardrails* (Research Paper No. 15). Zenodo. https://doi.org/10.5281/zenodo.25265821
+Kouatonou, A. (2026). *Open AI Can Heal, Open AI Can Harm: Tiered Access, Verification, and Why Public Science Needs Guardrails* (Research Paper No. 15). Zenodo. https://doi.org/10.5281/zenodo.25427932
 
 ## License
 CC-BY-4.0 (Zenodo record). See `LICENSE`.
