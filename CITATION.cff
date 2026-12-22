@@ -6,8 +6,8 @@ authors:
     family-names: Kouatonou
     orcid: "https://orcid.org/0009-0005-5500-4919"
     affiliation: "Mercy University"
-doi: "10.5281/zenodo.25265821"
-url: "https://doi.org/10.5281/zenodo.25265821"
+doi: "10.5281/zenodo.25427932"
+url: "https://doi.org/10.5281/zenodo.25427932"
 repository-code: "https://github.com/kadjimonn-cell/open-ai-can-heal-open-ai-can-harm"
 license: CC-BY-4.0
 date-released: "2026-12-15"
@@ -34,6 +34,6 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0005-5500-4919"
       affiliation: "Mercy University"
   title: "Open AI Can Heal, Open AI Can Harm: Tiered Access, Verification, and Why Public Science Needs Guardrails"
-  doi: "10.5281/zenodo.25265821"
+  doi: "10.5281/zenodo.25427932"
   year: 2026
   publisher: Zenodo
